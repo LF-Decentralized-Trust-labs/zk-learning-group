@@ -494,7 +494,7 @@ https://www.sec.gov/newsroom/speeches-statements/peirce-looking-change-haystacks
 
 -  ***December 10, 2026*** :  Wrap up 2026, zero knowledge order book matching      
 Slideshow : [Link to the slideshow](https://docs.google.com/presentation/d/1Fpec985YFxjF4NwsehoRrdJDlS9p718LcUJ9KGhOfvI/edit?usp=sharing)    
-docs\Wrapup 2026, ZK order book matching.pdf
+docs\Wrapup 2026, ZK order book matching.pdf  
 Recording : [Link to the recording](https://www.youtube.com/watch?v=nzs4pctUg5w)        
 Meetup: [Link to the meetup](https://www.meetup.com/lfdt-hungary/events/317237690/)   
 Code :   
