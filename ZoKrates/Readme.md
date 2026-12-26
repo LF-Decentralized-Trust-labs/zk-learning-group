@@ -5,7 +5,6 @@
 ## ZoKrates examples
 
 - Simple hello world: /ZoKrates_helloworld   
-- Simple 3x3 Sudoku example for ZoKrates: /ZoKrates_simplesudoku (TBD)  
-- Simple 9x9 Sudoku example for ZoKrates: (TBD)  
+- Simple 9x9 Sudoku example for ZoKrates:  /ZoKrated_sudoku
 
 
