@@ -326,7 +326,7 @@ Slideshow : [Link to the slideshow](https://docs.google.com/presentation/d/1ZaZw
 docs\ZoKrates.pdf    
 Recording :  [Link to the recording](https://www.youtube.com/watch?v=8zgo-bTmgt8)      
 Meetup: [Link to the meetup](https://www.meetup.com/lfdt-hungary/events/313781257/)   
-Code :   
+Code : /ZoKrates/ZoKrates_sudoku  
 Quiz (challenge) :  Build a simple (9,9)sudoku puzzle with ZoKrates     
 
     *Links and literature* :    
