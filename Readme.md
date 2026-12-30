@@ -62,7 +62,7 @@ Slideshow : [Link to the slideshow](https://docs.google.com/presentation/d/1MNTW
 docs\Polynomial_Commitments.pdf   
 Recording :  [Link to the recording](https://www.youtube.com/watch?v=6MUT-Y-W7JQ&list=PL0MZ85B_96CF5Q56H60fIZOXZPJn0PQYk)   
 Meetup: [Link to the meetup](https://www.meetup.com/lfdt-hungary/events/306309519/)  
-Quiz :  
+Quiz : quiz\polynomial.md  
 
     *Links and literature* :  
 Commitment schemes:
@@ -82,7 +82,7 @@ Slideshow :  [Link to the slideshow](https://docs.google.com/presentation/d/1UtF
 docs\Interactive_Oracle_Proofs.pdf   
 Recording :  [Link to the recording](https://www.youtube.com/watch?v=6MUT-Y-W7JQ&list=PL0MZ85B_96CF5Q56H60fIZOXZPJn0PQYk)   
 Meetup:  [Link to the meetup](https://www.meetup.com/lfdt-hungary/events/306831819/)  
-Quiz : 
+Quiz : quiz\polynomial.md  
 
     *Links and literature* :  
 A guide to Zero Knowledge Proofs (Part 2)   
@@ -284,7 +284,8 @@ docs\STARK.pdf
 Recording :  [Link to the recording](https://www.youtube.com/watch?v=P41QcEFEoBw&list=PL0MZ85B_96CEmmy0C6NF52ZCMNcY1Wryf&index=4)       
 Meetup: [Link to the meetup](https://www.meetup.com/lfdt-hungary/events/312454081/)   
 Code :   
-Quiz (challenge) : Experiment with a STARK system on your own     
+Quiz (challenge) : Experiment with a STARK system on your own   
+Quiz (questions) : quiz\stark.md    
 
     *Links and literature* :    
 STARK 101   
@@ -306,6 +307,8 @@ Recording :  [Link to the recording](https://www.youtube.com/watch?v=3idZqp4xxbY
 Meetup: [Link to the meetup](https://www.meetup.com/lfdt-hungary/events/312600068/)   
 Code :   
 Quiz (challenge) :  Experiment the FRI proof part of with the STARKWare tutorial proof on your own    
+Quiz (questions) : quiz\fri.md    
+
 
     *Links and literature* :    
 Reed-Solomon Error Correcting Codes from the Bottom Up   
@@ -455,6 +458,7 @@ Recording :  [Link to the recording](https://www.youtube.com/watch?v=dLvIQkeU0zU
 Meetup: [Link to the meetup](https://www.meetup.com/lfdt-hungary/events/316783773/)   
 Code :   
 Quiz (challenge) :  Analyze how an existing application with ZK should be migrated to post quantum    
+Quiz (questions) : quiz\quantum.md 
 
     *Links and literature* :    
 Zero-Knowledge Proofs in Blockchain Becoming Quantum Secure   
