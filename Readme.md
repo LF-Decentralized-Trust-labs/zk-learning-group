@@ -414,7 +414,7 @@ Slideshow :   [Link to the slideshow](https://docs.google.com/presentation/d/12-
 docs\Introduction to ZkSync.pdf   
 Recording :    [Link to the recording](https://www.youtube.com/watch?v=iIvv4RuAZOg)      
 Meetup:  Meetup: [Link to the meetup](https://www.meetup.com/lfdt-hungary/events/315946671/)   
-Code :   
+Code : ZkSync\ZkSync_sudoku  
 Quiz (challenge) :  Build a simple (9,9) Sudoku in Solidity and deploy it to a ZKsync chain or rollup   
 
     *Links and literature* :    
